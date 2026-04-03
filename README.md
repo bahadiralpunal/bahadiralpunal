@@ -1,5 +1,12 @@
 ## Hi there 👋
 
+## 🎓 Graduation Project
+
+### 🌍 WorldSim
+🔗 https://github.com/bariskiral/worldSim  
+
+Üniversite bitirme projesi olarak geliştirilen bir dünya simülasyon sistemi.  
+Projede contributor olarak aktif rol aldım.
 <!--
 **bahadiralpunal/bahadiralpunal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
